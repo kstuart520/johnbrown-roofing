@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact John Brown Roofing & Construction — get a free quote within 24 hours. Serving San Marcos, Kerrville, Austin, and Houston, TX.">
+  <title>Contact | John Brown Roofing & Construction</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="site-nav">
+  <a href="index.html" class="nav-logo">John Brown Roofing<span>&amp; Construction</span></a>
+  <ul class="nav-links">
+    <li><a href="about.html">About</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="portfolio.html">Portfolio</a></li>
+    <li><a href="testimonials.html">Testimonials</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger" aria-label="Open menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<div class="mobile-menu" id="mobile-menu">
+  <a href="about.html">About</a>
+  <a href="services.html">Services</a>
+  <a href="portfolio.html">Portfolio</a>
+  <a href="testimonials.html">Testimonials</a>
+  <a href="contact.html">Contact</a>
+</div>
+
+<div class="page-hero">
+  <h1>Get a Free Quote</h1>
+  <p>Fill out the form or call directly — we respond within 24 hours.</p>
+</div>
+
+<section class="section-pad">
+  <div class="container">
+    <div class="contact-grid">
+
+      <!-- CONTACT INFO -->
+      <div class="contact-info fade-up">
+        <div>
+          <div class="section-eyebrow">Reach Us</div>
+          <h2 class="section-title">Let's Talk About Your Project</h2>
+          <p class="section-body">Ready to get started? Have a question? Dealing with an emergency? Reach out by phone, email, or the form — we'll get back to you fast.</p>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-icon-wrap">📞</div>
+          <div>
+            <div class="contact-label">Phone</div>
+            <div class="contact-value"><a href="tel:5123954681">(512) 395-4681</a></div>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-icon-wrap">✉️</div>
+          <div>
+            <div class="contact-label">Email</div>
+            <div class="contact-value"><a href="mailto:johnbrownrandc@gmail.com">johnbrownrandc@gmail.com</a></div>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-icon-wrap">📍</div>
+          <div>
+            <div class="contact-label">Based In</div>
+            <div class="contact-value">San Marcos, TX</div>
+            <div style="font-size:13px; color:var(--text2); margin-top:4px; font-family:var(--ui-font);">Serving Kerrville · Austin · Houston</div>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-icon-wrap">🕐</div>
+          <div>
+            <div class="contact-label">Response Time</div>
+            <div class="contact-value">Within 24 hours</div>
+            <div style="font-size:13px; color:var(--text2); margin-top:4px; font-family:var(--ui-font);">Emergency calls answered immediately</div>
+          </div>
+        </div>
+
+        <div style="padding:20px; background:var(--bg2); border-left:3px solid var(--accent); margin-top:8px;">
+          <div style="font-family:var(--ui-font); font-size:12px; letter-spacing:0.12em; text-transform:uppercase; color:var(--accent); margin-bottom:6px;">Insurance Help</div>
+          <p style="font-size:14px; color:var(--text2); line-height:1.6;">Dealing with storm damage? We work directly with your insurance company at no extra cost. Call us before you call your adjuster.</p>
+        </div>
+      </div>
+
+      <!-- CONTACT FORM -->
+      <div class="fade-up">
+        <div id="form-success" class="form-success"></div>
+        <form
+          id="contact-form"
+          class="contact-form"
+          action="https://formspree.io/f/xzdyagob"
+          method="POST"
+        >
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Your Name *</label>
+              <input type="text" id="name" name="name" placeholder="John Smith" required>
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="(512) 000-0000">
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address *</label>
+            <input type="email" id="email" name="email" placeholder="you@email.com" required>
+          </div>
+          <div class="form-group">
+            <label for="service">Service Needed</label>
+            <select id="service" name="service">
+              <option value="">Select a service...</option>
+              <option>Roof Replacement</option>
+              <option>Roof Inspection</option>
+              <option>Emergency Repair</option>
+              <option>Roof Leak Repair</option>
+              <option>General Construction</option>
+              <option>Insurance Claim Help</option>
+              <option>Other / Not Sure</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="location">Your Location</label>
+            <input type="text" id="location" name="location" placeholder="City, TX">
+          </div>
+          <div class="form-group">
+            <label for="message">Tell Us About Your Project *</label>
+            <textarea id="message" name="message" placeholder="Describe what you need done, any urgency, and the best way to reach you..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary form-submit" style="width:100%; justify-content:center; font-size:13px; padding:17px;">
+            Send Message — We'll Respond Within 24 Hours →
+          </button>
+          <p style="font-size:12px; color:var(--text2); text-align:center; font-family:var(--ui-font);">No spam. No pressure. Just a free quote.</p>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div>
+        <div class="footer-brand-name">John Brown Roofing &amp; Construction</div>
+        <div class="footer-brand-sub">Licensed &amp; Insured · San Marcos, TX</div>
+        <p class="footer-brand-desc">Serving homeowners and businesses across Kerrville, Austin, Houston, and the Texas Hill Country for over 20 years.</p>
+      </div>
+      <div class="footer-col">
+        <div class="footer-col-title">Pages</div>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="portfolio.html">Portfolio</a></li>
+          <li><a href="testimonials.html">Testimonials</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <div class="footer-col-title">Contact</div>
+        <ul>
+          <li><a href="tel:5123954681">(512) 395-4681</a></li>
+          <li><a href="mailto:johnbrownrandc@gmail.com">johnbrownrandc@gmail.com</a></li>
+          <li><a href="contact.html">Request a Quote</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copy">© 2025 John Brown Roofing &amp; Construction · San Marcos, TX · All rights reserved</p>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
