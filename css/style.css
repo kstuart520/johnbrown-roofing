@@ -445,7 +445,8 @@ ul { list-style: none; }
   .metal-showcase-grid .gallery-item,
   .metal-showcase-grid .gallery-item:nth-child(1) {
     grid-column: span 1;
-    min-height: 220px;
+    min-height: 0;
+    aspect-ratio: 4/3;
   }
   .service-photo-row { grid-template-columns: 1fr; }
 }
