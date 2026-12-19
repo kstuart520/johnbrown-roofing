@@ -49,9 +49,11 @@ document.addEventListener('DOMContentLoaded', () => {
   const lightboxImg = document.getElementById('lightbox-img');
 
   if (lightbox) {
-    document.querySelectorAll('.gallery-item[data-full]').forEach(item => {
+    document.querySelectorAll('.gallery-item[data-full], .portfolio-item[data-full]').forEach(item => {
       item.addEventListener('click', () => {
         lightboxImg.src = item.dataset.full;
+        const thumb = item.querySelector('img');
+        lightboxImg.alt = thumb ? thumb.alt : 'Project photo';
         lightbox.classList.add('open');
         document.body.style.overflow = 'hidden';
       });
